@@ -1,5 +1,7 @@
 # STEPFLOW Mobile
 
+> This repository is a monorepo hosting separate projects. Stepflow (the mobile rhythm-training app at the repository root) and SOPO (in `agents/sopo-agent-advanced-strategy/`) are separate projects — SOPO is not part of Stepflow.
+
 ## Monorepo scaffolding
 
 The repository now includes placeholder directories for adding separate projects into one shared repository without blending them into one application runtime.
@@ -17,12 +19,11 @@ tools/
 - `apps/socketio-server` is reserved for the `socket.io`-based realtime server.
 - `apps/botpress` is reserved for the Botpress project.
 - `tools/codex` is reserved for the Codex terminal tool.
-- `agents/sopo-agent-advanced-strategy` is reserved for the SOPO agent project.
+- `agents/sopo-agent-advanced-strategy` is the separate SOPO agent project. It is not part of Stepflow and should not be merged into the mobile app source tree.
 
 See [docs/MONOREPO.md](docs/MONOREPO.md) for the isolation rules and current scaffold status.
 
-## Project Overview Sopo bot
-call legal plays in real time sopo
+## Project Overview
 
 ## Key Features
 - **Real-time Data Display**: Fetch and display results from STEPFLOW-backend.
