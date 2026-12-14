@@ -1,6 +1,6 @@
 # Monorepo scaffolding
 
-This repository now includes top-level scaffolding for hosting multiple projects in one Git repository without blending them into one runtime.
+This repository hosts multiple separate projects in one Git repository (a monorepo) without blending them into one runtime. In particular, Stepflow and SOPO are separate projects: SOPO is not part of Stepflow.
 
 ## Layout
 
@@ -26,6 +26,6 @@ tools/
 - `apps/socketio-server` is a placeholder Node workspace.
 - `apps/botpress` is a placeholder Node workspace.
 - `tools/codex` is a placeholder workspace for the Rust tool.
-- `agents/sopo-agent-advanced-strategy` is a placeholder workspace for the agent project.
+- `agents/sopo-agent-advanced-strategy` is the separate SOPO agent project, kept isolated from Stepflow.
 
 The existing mobile app remains in place at the repository root for now. A future follow-up can move it under `apps/mobile` if you want a full workspace migration.
